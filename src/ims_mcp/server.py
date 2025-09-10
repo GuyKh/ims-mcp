@@ -194,22 +194,22 @@ async def handle_list_tools() -> List[Tool]:
     return [
         Tool(
             name="get_forecast_data",
-            description="Get weather forecast data for a specific location",
+            description="Get weather forecast data for a specific location (based on ims://locations location_id), by language: 'he'(Hebrew), 'en'(English)",
             inputSchema=ForecastDataParams.model_json_schema(),
         ),
         Tool(
             name="get_ims_alerts",
-            description="Get current weather alerts from IMS",
+            description="Get current weather alerts from IMS, by language: 'he'(Hebrew), 'en'(English)",
             inputSchema=IMSAlertsParams.model_json_schema(),
         ),
         Tool(
             name="get_weather_analysis",
-            description="Get current weather analysis for a specific location",
+            description="Get current weather analysis for a specific location (based on ims://locations location_id), by language: 'he'(Hebrew), 'en'(English)",
             inputSchema=WeatherAnalysisParams.model_json_schema(),
         ),
         Tool(
             name="get_city_portal",
-            description="Get comprehensive location information including weather data",
+            description="Get comprehensive location information including weather data (based on ims://locations location_id), by language: 'he'(Hebrew), 'en'(English)",
             inputSchema=CityPortalParams.model_json_schema(),
         ),
     ]
